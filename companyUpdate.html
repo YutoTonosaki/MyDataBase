@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<!--(c) Saeed Mirjalili / Adapted for CompanyDB -->
+<html lang="en" xmlns="http://www.w3.org/1999/xhtml">
+  <head>
+    <meta charset="utf-8" />
+    <title>Update Employee Record</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <h1>Update Employee Record</h1>
+    <p>Specify the Employee's SSN and the new details to update:</p>
+
+    <form method="post" action="php/company/updateEmployee.php">
+      <fieldset>
+        <legend>Update Employee Information:</legend>
+        <label>Employee SSN</label><input type="number" name="ssn" required /> <br />
+        <hr style="border: 0; border-top: 1px solid #ccc; margin: 15px 0;" />
+        
+        <p style="font-size: 13px; color: gray; margin-top: 0;">Enter new values (leave fields empty if you do not wish to change them):</p>
+        <label>New Salary</label><input type="number" step="0.01" name="salary" /> <br />
+        <label>New Bonus</label><input type="number" step="0.01" name="bonus" /> <br />
+        <label>New Dept (DNumber)</label><input type="number" name="dnumber" /> <br />
+        <br />
+        <input type="submit" value="Submit Updates" />
+      </fieldset>
+    </form>
+
+    <br />
+    <a href="companyIndex.html">Back to CompanyDB Homepage</a>
+  </body>
+</html>

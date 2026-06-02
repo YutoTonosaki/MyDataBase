@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<!--(c) Saeed Mirjalili / Adapted for CompanyDB -->
+<html lang="en" xmlns="http://www.w3.org/1999/xhtml">
+  <head>
+    <meta charset="utf-8" />
+    <title>Search Employee Records</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <h1>Search Employee Records</h1>
+
+    <!-- 1. Display All Employees -->
+    <form method="post" action="php/company/selectAllEmployee.php">
+      <fieldset>
+        <legend>Display All Employees:</legend>
+        <br />
+        <input type="submit" value="Show All Employees" />
+      </fieldset>
+    </form>
+
+    <br />
+    <br />
+
+    <!-- 2. Search by Last Name -->
+    <form method="post" action="php/company/selectLikeEmployee.php">
+      <fieldset>
+        <legend>Search Employees by Last Name:</legend>
+        <label>Last Name Starts with</label><input type="text" name="lname" required /> <br />
+        <br />
+        <input type="submit" value="Search" />
+      </fieldset>
+    </form>
+
+    <br />
+    <br />
+
+    <!-- 3. Search by Department Number -->
+    <form method="post" action="php/company/selectWhereEmployee.php">
+      <fieldset>
+        <legend>Filter Employees by Department:</legend>
+        <label>Dept Number (DNumber)</label><input type="number" name="dnumber" required /> <br />
+        <br />
+        <input type="submit" value="Filter" />
+      </fieldset>
+    </form>
+
+    <br />
+    <a href="companyIndex.html">Back to CompanyDB Homepage</a>
+  </body>
+</html>

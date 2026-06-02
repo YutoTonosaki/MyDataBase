@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<!--(c) Saeed Mirjalili / Adapted for CompanyDB -->
+<html lang="en" xmlns="http://www.w3.org/1999/xhtml">
+  <head>
+    <meta charset="utf-8" />
+    <title>Delete Employee Record</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <h1>Delete Employee Record</h1>
+    <p>Delete an employee's record permanently, given their SSN:</p>
+
+    <form method="post" action="php/company/deleteEmployee.php">
+      <fieldset>
+        <legend>Delete Employee:</legend>
+        <label>Employee SSN</label><input type="number" name="ssn" required /> <br />
+        <br />
+        <input type="submit" value="Delete Employee" style="background: red;" />
+      </fieldset>
+    </form>
+
+    <br />
+    <a href="companyIndex.html">Back to CompanyDB Homepage</a>
+  </body>
+</html>
